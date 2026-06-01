@@ -40,4 +40,6 @@ app.post("/convert/text", (req, res) => {
 
 app.listen(3001, () => console.log("API activa"));
 
-Añadir API
+app.get("/test", (req, res) => {
+  res.send("API funcionando");
+});
